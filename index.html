@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Negrão do Transporte — Serviços de Transporte</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Negrão do Transporte</a>
+      <nav class="nav">
+        <a href="#services">Serviços</a>
+        <a href="#about">Sobre</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" aria-label="Alternar tema">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <h1>Transporte seguro e confiável para sua carga</h1>
+        <p>Desde 1998, a Negrão do Transporte entrega soluções logísticas sob medida com rastreabilidade, pontualidade e suporte 24/7.</p>
+        <a class="btn primary" href="#contact">Solicitar Orçamento</a>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Serviços</h2>
+        <div class="grid services-grid">
+          <article class="card">
+            <h3>Frete Rodoviário</h3>
+            <p>Frotas próprias para cargas fracionadas e lotação com cobertura nacional.</p>
+          </article>
+          <article class="card">
+            <h3>Transporte de Cargas Especiais</h3>
+            <p>Veículos e equipe treinada para transporte de cargas superdimensionadas e especiais.</p>
+          </article>
+          <article class="card">
+            <h3>Logística e Armazenagem</h3>
+            <p>Soluções integradas de armazenagem, cross-docking e distribuição last-mile.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>Sobre Nós</h2>
+        <p>A Negrão do Transporte nasceu de uma família de transportadores. Nossa missão é entregar valor conectando pessoas e negócios com segurança e responsabilidade ambiental.</p>
+        <ul class="values">
+          <li><strong>Missão:</strong> Transporte eficiente e ético.</li>
+          <li><strong>Visão:</strong> Ser referência em logística sustentável.</li>
+          <li><strong>Valores:</strong> Segurança, pontualidade e transparência.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container">
+        <h2>Perguntas Frequentes</h2>
+        <div class="accordion">
+          <div class="item">
+            <button class="q">Como solicito um orçamento?</button>
+            <div class="a">Use o formulário de contato nesta página ou ligue para nosso número comercial.</div>
+          </div>
+          <div class="item">
+            <button class="q">Vocês acompanham a carga em tempo real?</button>
+            <div class="a">Sim — oferecemos rastreamento por GPS e atualização via e-mail/SMS.</div>
+          </div>
+          <div class="item">
+            <button class="q">Atendem transporte internacional?</button>
+            <div class="a">Atualmente focamos no mercado nacional, com parceiros para rotas internacionais sob demanda.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contato</h2>
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <label>Nome<input type="text" name="name" id="name" required></label>
+            <label>E-mail<input type="email" name="email" id="email" required></label>
+          </div>
+          <label>Mensagem<textarea name="message" id="message" rows="5" required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Negrão do Transporte</div>
+      <div class="socials">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <a id="whatsapp" class="whatsapp" href="https://api.whatsapp.com/send?phone=5511999999999&text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento" target="_blank" aria-label="WhatsApp">💬</a>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
